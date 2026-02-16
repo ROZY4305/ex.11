@@ -1,0 +1,41 @@
+print("NAME:ROZYBUSHRA UIN:251A006")
+print("DATE:16-2-26")
+
+print("1.ADDITION")
+print("2.SUBTACTION")
+print("3.MULTIPLICATION")
+print("4.MODULUS")
+print("5.DIVISION")
+def add(num1,num2):
+    sum=num1+num2
+    print("ADDITION:",sum)
+def sub(num1,num2):
+    sub=num1-num2
+    print("SUBTRACTION:",sub)
+def mul(num1,num2):
+    mul=num1*num2
+    print("MULTIPLY:",mul)
+def mod(num1,num2):
+    mod=num1%num2
+    print("MODULUS:",mod)
+def div(num1,num2):
+    if num2==0:
+        print("ERROR:CANNOT DIVIDE BY ZERO")
+    else:
+        div=num1/num2
+        print("DIVISION:",div)
+value1=int(input("ENTER FIRST VALUE:"))
+value2=int(input("ENTER SECOND VALUE:"))
+choice=int(input("ENTER YOUR CHOICE:"))
+if choice==1:
+    add(value1,value2)
+elif choice==2:
+    sub(value1,value2)
+elif choice==3:
+    mul(value1,value2)
+elif choice==4:
+    mod(value1,value2)
+elif choice==5:
+    div(value1,value2)
+else:
+    print("INVALID CHOICE")
